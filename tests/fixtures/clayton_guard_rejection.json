@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "id": "clayton_guard_rejection",
+  "status": "UNRESOLVED",
+  "inputs": {"d": 128, "theta": 10000.0, "u": 0.5},
+  "expected": {"error": "FloatingPointError"}
+}

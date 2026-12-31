@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "id": "ar1_rho_095",
+  "status": "UNRESOLVED",
+  "inputs": {"rho": 0.95, "n": 2000, "seed": 2026},
+  "expected": {"ess_less_than": 400}
+}

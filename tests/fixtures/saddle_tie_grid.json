@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "id": "saddle_tie_grid",
+  "status": "UNRESOLVED",
+  "inputs": {"center": [5.0, 10.0], "step5": [0.1, 0.1], "step10": [0.2, 0.2]},
+  "expected": {"same_shape": [2], "no_linear_contour_imputation": true}
+}

@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "id": "confirmed_mlmc_variance_only",
+  "status": "CONFIRMED",
+  "inputs": {"levels": 2, "N_l": [3, 3]},
+  "expected": {"mse_kind": "variance_only", "mse": null}
+}

@@ -1,0 +1,15 @@
+seed: 24680
+draws: 2000
+chains: 4
+nesting:
+  levels: 6
+  samples_per_level: 800
+mlmc:
+  levels: 6
+  coupling_samples: 200
+features:
+  copula: false
+  paraconsistent: false
+  sobol: false
+  contour_search: false
+  calibration: false
