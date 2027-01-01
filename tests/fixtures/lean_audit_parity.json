@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "manifest": {
+    "config": {
+      "seed": 2718,
+      "draws": 32
+    },
+    "seed_root": 2718,
+    "seed_namespace": "parity-fixture",
+    "mse_kind": "variance_plus_bias_squared",
+    "n_clipped": 0,
+    "invalid_fraction": 0.0,
+    "stochastic_warning": false,
+    "approx_flags": {
+      "approx_crn_comparison": false,
+      "exact_mh_or_jitter_zero": true
+    },
+    "goodhart_caveats": [
+      "deterministic parity fixture"
+    ]
+  },
+  "clean_diagnostics": {
+    "divergences": 0,
+    "nan_gradients": 0,
+    "inf_gradients": 0,
+    "clipping_count": 0,
+    "adaptation_warning": false,
+    "total_draws": 32
+  },
+  "invalid_receipts": [
+    {
+      "name": "zeroed",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "tampered",
+      "digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    }
+  ],
+  "invalid_diagnostics": [
+    {
+      "name": "missing_nan_gradients",
+      "field": "nan_gradients",
+      "kind": "missing",
+      "error": "nan_gradients diagnostic is missing"
+    },
+    {
+      "name": "none_clipping_count",
+      "field": "clipping_count",
+      "kind": "none",
+      "error": "clipping_count diagnostic is missing"
+    },
+    {
+      "name": "nan_divergences",
+      "field": "divergences",
+      "kind": "nan",
+      "error": "divergences diagnostic must be a finite integer count"
+    },
+    {
+      "name": "infinite_gradient_count",
+      "field": "inf_gradients",
+      "kind": "infinity",
+      "error": "inf_gradients diagnostic must be a finite integer count"
+    }
+  ],
+  "sampler_boundary": {
+    "python_sampler_tag": "hmc_nuts",
+    "python_exact_mh_or_jitter_zero": false,
+    "lean_sampler_class": "hmcNuts",
+    "lean_receipt": "verifiedMatch",
+    "lean_divergence": "presentNat",
+    "lean_nan_gradient": "presentNat",
+    "lean_inf_gradient": "presentNat",
+    "lean_jitter_zero": false,
+    "lean_coupled_shared_key": false,
+    "lean_variance_only": false,
+    "python_expected_partition": "quarantined",
+    "python_expected_reason": "zero-jitter exact MH not certified",
+    "lean_model_expected_partition": "certified"
+  }
+}

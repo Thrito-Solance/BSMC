@@ -1,0 +1,11 @@
+name = "lean_auditor"
+version = "0.1.0"
+defaultTargets = ["LeanAuditor", "lean_auditor"]
+
+[[lean_lib]]
+name = "LeanAuditor"
+roots = ["LeanAuditor"]
+
+[[lean_exe]]
+name = "lean_auditor"
+root = "Main"

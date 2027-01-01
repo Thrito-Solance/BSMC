@@ -35,11 +35,13 @@ def resolve_saddle_case5(center: np.ndarray, step5: np.ndarray, step10: np.ndarr
     step10 = np.asarray(step10, dtype=float)
     if center.shape != (2,) or step5.shape != (2,) or step10.shape != (2,) or not np.all(np.isfinite([*center, *step5, *step10])):
         raise ContourError("shape", "saddle inputs must be finite 2-vectors")
-    # The 5/10 convention selects the 5-point center resolution unless it
-    # diverges; no linear contour interpolation is performed.
+    # Tie convention: use the 5-point candidate only when it equals the
+    # 10-point candidate coordinate-wise within a 1e-12 absolute/relative
+    # tolerance.  Otherwise return the supplied center.  No contour values
+    # are linearly interpolated or imputed.
     candidate = center + step5
     far = center + step10
-    if np.isclose(candidate, far).all():
+    if np.isclose(candidate, far, rtol=1e-12, atol=1e-12).all():
         return candidate
     return center
 
